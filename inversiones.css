@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+    color: #333;
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+/* HERO HEADER */
+.hero {
+    background: linear-gradient(135deg, #0a1f44, #1b3f8b);
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero h3 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.confidential {
+    margin-top: 12px;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* SECCIONES */
+.section {
+    width: 90%;
+    max-width: 950px;
+    margin: 50px auto;
+}
+
+.light {
+    background: #f4f6f9;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+/* TITULOS */
+h2 {
+    color: #0a1f44;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+h3 {
+    color: #1b3f8b;
+    margin-bottom: 8px;
+}
+
+/* LISTAS */
+.list {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.list li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* GRID DE INVERSIONISTAS */
+.investor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* TARJETA DE INVERSIONISTA */
+.investor-card {
+    background: #ffffff;
+    padding: 22px;
+    border-left: 5px solid #0a1f44;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.investor-card:hover {
+    transform: translateY(-4px);
+}
+
+/* DESTACADO INVERSIONISTA PRINCIPAL */
+.highlight {
+    border-left: 5px solid #1b3f8b;
+    background: #f9fbff;
+}
+
+/* LINKS */
+a {
+    color: #0a1f44;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background: #0a1f44;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 60px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: white;
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero h3 {
+        font-size: 18px;
+    }
+
+    .section {
+        margin: 35px auto;
+    }
+}
